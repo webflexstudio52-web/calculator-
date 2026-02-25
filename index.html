@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>✨ scientific · nav & footer ✨</title>
+    <link rel="icon" type="image/jpeg" href="image/icon.jpg">
+    <link rel="stylesheet" href="style.css">
+    <!-- include a monospace font for display (optional but clean) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&family=Fira+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- navigation bar -->
+    <nav class="navbar">
+        <div class="logo">
+            ⚡ <span>SciCalc</span>
+        </div>
+        <div class="nav-links">
+            <a href="#">basic</a>
+            <a href="#">sci</a>
+            <a href="#">graph</a>
+            <a href="#">more</a>
+        </div>
+    </nav>
+
+    <!-- main calculator card -->
+    <div class="calculator">
+        <!-- dual display: history + current input/result -->
+        <div class="display">
+            <div id="history"> </div>
+            <input type="text" id="result" readonly value="0" inputmode="none">
+        </div>
+
+        <!-- button grid (scientific + full featured) -->
+        <div class="keys" id="keysContainer">
+            <!-- memory & clear row (5 cols) -->
+            <button class="btn btn-memory" data-action="mc">MC</button>
+            <button class="btn btn-memory" data-action="mr">MR</button>
+            <button class="btn btn-memory" data-action="m+">M+</button>
+            <button class="btn btn-memory" data-action="m-">M-</button>
+            <button class="btn btn-memory" data-action="ms">MS</button>
+
+            <!-- first scientific row -->
+            <button class="btn btn-sci" data-action="(">(</button>
+            <button class="btn btn-sci" data-action=")">)</button>
+            <button class="btn btn-sci" data-action="del">DEL</button>
+            <button class="btn btn-sci" data-action="ac">AC</button>
+            <button class="btn btn-sci" data-action="inv">inv</button>
+
+            <!-- functions row 1: trig & log -->
+            <button class="btn btn-sci" data-action="sin">sin</button>
+            <button class="btn btn-sci" data-action="cos">cos</button>
+            <button class="btn btn-sci" data-action="tan">tan</button>
+            <button class="btn btn-sci" data-action="ln">ln</button>
+            <button class="btn btn-sci" data-action="log">log</button>
+
+            <!-- row 2: hyperbolic / power / root -->
+            <button class="btn btn-sci" data-action="sinh">sinh</button>
+            <button class="btn btn-sci" data-action="cosh">cosh</button>
+            <button class="btn btn-sci" data-action="tanh">tanh</button>
+            <button class="btn btn-sci" data-action="√">√</button>
+            <button class="btn btn-sci" data-action="^">x^y</button>
+
+            <!-- row 3: constants & factorial / percent -->
+            <button class="btn btn-sci" data-action="π">π</button>
+            <button class="btn btn-sci" data-action="e">e</button>
+            <button class="btn btn-sci" data-action="!">n!</button>
+            <button class="btn btn-sci" data-action="%">%</button>
+            <button class="btn btn-sci" data-action="1/x">1/x</button>
+
+            <!-- numbers & basic operators row 4 -->
+            <button class="btn" data-action="7">7</button>
+            <button class="btn" data-action="8">8</button>
+            <button class="btn" data-action="9">9</button>
+            <button class="btn btn-operator" data-action="/">÷</button>
+            <button class="btn btn-operator" data-action="*">×</button>
+
+            <!-- row 5 -->
+            <button class="btn" data-action="4">4</button>
+            <button class="btn" data-action="5">5</button>
+            <button class="btn" data-action="6">6</button>
+            <button class="btn btn-operator" data-action="-">−</button>
+            <button class="btn btn-operator" data-action="+">+</button>
+
+            <!-- row 6: zero, dot, back, equals (equals gets extra bottom margin) -->
+            <button class="btn btn-zero" data-action="0">0</button>
+            <button class="btn" data-action=".">.</button>
+            <button class="btn" data-action="back" style="background:#b04d4d; box-shadow:0 8px 0 #692e2e;">⌫</button>
+            <button class="btn btn-equals" data-action="=">=</button>
+        </div>
+    </div>
+
+    <!-- footer -->
+    <footer class="footer">
+        <span>🧮 scientific calculator · </span>
+        <a href="#">about</a> · <a href="#">privacy</a> · <a href="#">contact</a>
+        <span style="margin-left: 8px;">© 2026 Creator by CodeWithSufyan</span>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
